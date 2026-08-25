@@ -1,3 +1,5 @@
+
+
 # Apache Flink
 
 Apache Flink is an open source stream processing framework with powerful stream- and batch-processing capabilities.
@@ -80,7 +82,7 @@ mvn clean package -DskipTests # this will take up to 10 minutes
 
 Flink is now installed in `build-target`
 
-*NOTE: Maven 3.3.x can build Flink, but will not properly shade away certain dependencies. Maven 3.0.3 creates the libraries properly.
+*NOTE: Maven 3.3.x can build Flink, but will not properly shade away certain dependencies. Maven 3.2.5 creates the libraries properly.
 To build unit tests with Java 8, use Java 8u51 or above to prevent failures in unit tests that use the PowerMock runner.*
 
 ## Developing Flink
@@ -155,4 +157,3 @@ model.vertex 可以设置需要做Scaling的operator，我们的prototype暂时�
 这里有一张我们以前的系统架构图，希望可以提供一定的参考，这里StreamSwitch可以替换成Morphling。
 
 ![image](https://user-images.githubusercontent.com/24371733/149704118-cea2c4da-c2e8-4217-92f8-c14662c071d6.png)
-
